@@ -1,0 +1,1 @@
+GitHub Pages用。全ファイルを同じ公開ディレクトリに配置してください。公開URL確定後、index.html の head に twitter:image と og:image の絶対URLを設定してください。公開前に登場人物の了承を確認してください。第2話はPDF版です。
